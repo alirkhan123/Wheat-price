@@ -1,0 +1,6 @@
+{
+  "name": "Wheat Price Comparator",
+  "description": "A technical tool to compare local Pakistani wheat prices with international market rates, featuring real-time currency conversion and unit normalization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
